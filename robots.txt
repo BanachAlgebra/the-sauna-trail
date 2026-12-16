@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://the-sauna-trail.pages.dev/sitemap.xml

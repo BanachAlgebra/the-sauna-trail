@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "The Sauna Trail",
+    "description": "",
+    "home_page_url": "https://the-sauna-trail.pages.dev",
+    "feed_url": "https://the-sauna-trail.pages.dev/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "SaunaTrail"
+    },
+    "items": [
+    ]
+}
